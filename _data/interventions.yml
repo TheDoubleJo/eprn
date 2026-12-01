@@ -404,3 +404,8 @@ interventions:
     lng: 3.416
     type: pigeons
     count: 1
+  - city: St Etienne
+    lat: 45.433
+    lng: 4.4
+    type: pigeons
+    count: 1
