@@ -409,3 +409,8 @@ interventions:
     lng: 4.4
     type: pigeons
     count: 1
+  - city: Cézac
+    lat: 45.091
+    lng: -0.419
+    type: flechage
+    count: 1
