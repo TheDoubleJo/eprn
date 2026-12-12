@@ -8,3 +8,5 @@ date: 2026-12-04 07:27:00 +0100
 ---
 
 Vous avez là toutes les conditions pour une expansion incontrôlables d'une colonie de rongeurs.
+
+Dans ces conditions, seul le tir réalisé par des professionnels permettra de revenir à une situation quasi normale gérable par de la lutte chimique.
