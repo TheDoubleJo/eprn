@@ -414,3 +414,8 @@ interventions:
     lng: -0.419
     type: flechage
     count: 1
+  - city: Ambares et Lagrave
+    lat: 44.926
+    lng: -0.485
+    type: flechage
+    count: 1
