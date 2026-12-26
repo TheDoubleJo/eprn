@@ -1,7 +1,7 @@
 ---
 layout: service
 title: Traitement Sanitaire par Tir - Régulation Faune en France - EPRN
-description: Service professionnel de traitement par tir létal et non létal en France. Dépigeonnage, régulation de la faune sauvage. Intervention rapide et discrète. Devis gratuit.
+description: Service professionnel de traitement sanitaire par tir létal et non létal en France. Dépigeonnage, rongeurs, régulation de la faune sauvage. Intervention rapide et discrète. Devis gratuit.
 keywords: traitement par tir, dépigeonnage, régulation faune, tir létal, tir non létal, pigeons, France, Charente-Maritime, Pons, EPRN
 image: /images/uploads/Logo EPRN 2026.jpg
 service_type: Traitement Sanitaire par Tir
