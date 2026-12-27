@@ -419,3 +419,8 @@ interventions:
     lng: -0.485
     type: flechage
     count: 1
+  - city: Saint Maigrin
+    lat: 45.419
+    lng: -0.28
+    type: flechage
+    count: 1
